@@ -72,43 +72,31 @@
   "exampleCount": 1,
   "findings": [],
   "config": null,
-  "entrypoints": [
-    "src/index.ts"
-  ],
+  "entrypoints": ["src/index.ts"],
   "modules": [
     {
       "path": "examples/basic-usage/index.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "dist/index.d.ts"
-      ],
+      "dependencies": ["dist/index.d.ts"],
       "exports": []
     },
     {
       "path": "src/constants/infra.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": [
-        "infraAdapterDescriptor"
-      ]
+      "exports": ["infraAdapterDescriptor"]
     },
     {
       "path": "src/features/local-compute/adapters/outbound/createNodeLocalHostProbe.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/localCompute.ts"
-      ],
-      "exports": [
-        "createNodeLocalHostProbe"
-      ]
+      "dependencies": ["src/types/localCompute.ts"],
+      "exports": ["createNodeLocalHostProbe"]
     },
     {
       "path": "src/features/local-compute/application/destroyLocalComputeAsync.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": [
-        "destroyLocalComputeAsync"
-      ]
+      "exports": ["destroyLocalComputeAsync"]
     },
     {
       "path": "src/features/local-compute/application/ensureLocalComputeAsync.ts",
@@ -117,9 +105,7 @@
         "src/features/local-compute/application/inspectLocalComputeSnapshotAsync.ts",
         "src/types/localCompute.ts"
       ],
-      "exports": [
-        "ensureLocalComputeAsync"
-      ]
+      "exports": ["ensureLocalComputeAsync"]
     },
     {
       "path": "src/features/local-compute/application/getLocalComputeStatusAsync.ts",
@@ -128,20 +114,13 @@
         "src/features/local-compute/application/inspectLocalComputeAsync.ts",
         "src/types/localCompute.ts"
       ],
-      "exports": [
-        "getLocalComputeStatusAsync"
-      ]
+      "exports": ["getLocalComputeStatusAsync"]
     },
     {
       "path": "src/features/local-compute/application/inspectLocalComputeAsync.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/localCompute.ts"
-      ],
-      "exports": [
-        "InspectedLocalCompute",
-        "inspectLocalComputeAsync"
-      ]
+      "dependencies": ["src/types/localCompute.ts"],
+      "exports": ["InspectedLocalCompute", "inspectLocalComputeAsync"]
     },
     {
       "path": "src/features/local-compute/application/inspectLocalComputeSnapshotAsync.ts",
@@ -150,9 +129,7 @@
         "src/features/local-compute/application/inspectLocalComputeAsync.ts",
         "src/types/localCompute.ts"
       ],
-      "exports": [
-        "inspectLocalComputeSnapshotAsync"
-      ]
+      "exports": ["inspectLocalComputeSnapshotAsync"]
     },
     {
       "path": "src/features/local-compute/application/planLocalComputeAsync.ts",
@@ -161,9 +138,7 @@
         "src/features/local-compute/application/inspectLocalComputeAsync.ts",
         "src/types/localCompute.ts"
       ],
-      "exports": [
-        "planLocalComputeAsync"
-      ]
+      "exports": ["planLocalComputeAsync"]
     },
     {
       "path": "src/features/local-compute/application/validateLocalComputeAsync.ts",
@@ -172,9 +147,7 @@
         "src/features/local-compute/application/inspectLocalComputeAsync.ts",
         "src/types/localCompute.ts"
       ],
-      "exports": [
-        "validateLocalComputeAsync"
-      ]
+      "exports": ["validateLocalComputeAsync"]
     },
     {
       "path": "src/features/local-compute/composition/createInfraAdapter.ts",
@@ -190,9 +163,7 @@
         "src/features/local-compute/application/validateLocalComputeAsync.ts",
         "src/types/localCompute.ts"
       ],
-      "exports": [
-        "createInfraAdapter"
-      ]
+      "exports": ["createInfraAdapter"]
     },
     {
       "path": "src/index.ts",
@@ -210,21 +181,14 @@
     {
       "path": "src/infraAdapter.test.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/index.ts",
-        "src/types/localCompute.ts"
-      ],
+      "dependencies": ["src/index.ts", "src/types/localCompute.ts"],
       "exports": []
     },
     {
       "path": "src/types/localCompute.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": [
-        "LocalComputeAdapterOptions",
-        "LocalHostObservation",
-        "LocalHostProbe"
-      ]
+      "exports": ["LocalComputeAdapterOptions", "LocalHostObservation", "LocalHostProbe"]
     }
   ],
   "exports": [
@@ -242,12 +206,8 @@
         "line": 21,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "LocalComputeAdapterOptions"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["LocalComputeAdapterOptions"],
       "signatures": [
         {
           "label": "(options?: LocalComputeAdapterOptions) => InfraComputeAdapter<\"local\">",
@@ -280,12 +240,8 @@
         "line": 10,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "LocalHostProbe"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["LocalHostProbe"],
       "signatures": [
         {
           "label": "() => LocalHostProbe",
@@ -311,9 +267,7 @@
         "line": 5,
         "column": 14
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [],
@@ -333,12 +287,8 @@
         "line": 19,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "LocalHostProbe"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["LocalHostProbe"],
       "signatures": [],
       "members": [
         {
@@ -365,9 +315,7 @@
         "line": 3,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -430,12 +378,8 @@
         "line": 12,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "LocalHostObservation"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["LocalHostObservation"],
       "signatures": [],
       "members": [
         {
