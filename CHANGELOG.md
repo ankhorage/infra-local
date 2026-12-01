@@ -1,5 +1,11 @@
 # @ankhorage/local
 
+## 0.3.38
+
+### Patch Changes
+
+- ff9834e: Update packages
+
 ## 0.3.37
 
 ### Patch Changes
