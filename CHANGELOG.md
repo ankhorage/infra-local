@@ -1,5 +1,12 @@
 # @ankhorage/local
 
+## 0.3.39
+
+### Patch Changes
+
+- bbff9f5: update packages
+- ff9834e: Fix conflicts
+
 ## 0.3.38
 
 ### Patch Changes
