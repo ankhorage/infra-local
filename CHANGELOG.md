@@ -1,5 +1,11 @@
 # @ankhorage/local
 
+## 0.3.40
+
+### Patch Changes
+
+- 15f1d19: Update dependencies: `@ankhorage/contracts`.
+
 ## 0.3.39
 
 ### Patch Changes
