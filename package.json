@@ -3,6 +3,7 @@
   "version": "0.3.40",
   "description": "Local-host compute adapter for provider-neutral Ankhorage infrastructure.",
   "type": "module",
+  "packageManager": "bun@1.4.5",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "sideEffects": false,
@@ -40,20 +41,21 @@
   },
   "scripts": {
     "build": "rm -rf dist tsconfig.tsbuildinfo && bun x tsc -p tsconfig.build.json",
-    "typecheck": "bun x tsc --noEmit -p tsconfig.json",
     "check-types": "bun run typecheck",
-    "test": "bun test src",
-    "test:packed-consumer": "bun consumer-tests/packedConsumer.ts",
+    "devtools:changeset:create": "ankh devtools changeset create",
+    "devtools:changeset:status": "ankh devtools changeset status",
+    "devtools:changeset:version": "ankh devtools changeset version",
+    "devtools:fallow:check": "ankh devtools fallow check",
+    "devtools:format:apply": "ankh devtools format apply",
+    "devtools:format:check": "ankh devtools format check",
+    "devtools:knip:check": "ankh devtools knip check",
+    "devtools:lint:apply": "ankh devtools lint apply",
+    "devtools:lint:check": "ankh devtools lint check",
     "docs": "paradox && ankhorage-prettier --write README.md docs",
     "prepack": "bun run build",
-    "lint": "ankhorage-eslint . --max-warnings=0",
-    "lint:fix": "ankhorage-eslint . --fix --max-warnings=0",
-    "format": "ankhorage-prettier --write .",
-    "format:check": "ankhorage-prettier --check .",
-    "knip:check": "ankhorage-knip",
-    "changeset": "ankhorage-changeset",
-    "changeset:status": "ankhorage-changeset status --since=origin/main",
-    "version-packages": "ankhorage-changeset version"
+    "test": "bun test src",
+    "test:packed-consumer": "bun consumer-tests/packedConsumer.ts",
+    "typecheck": "bun x tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
     "@ankhorage/contracts": "^27.1.0"
@@ -61,9 +63,8 @@
   "devDependencies": {
     "@ankhorage/devtools": "^3.4.6",
     "@ankhorage/paradox": "^0.7.7",
-    "@types/bun": "^1.4.5",
     "@types/node": "^26.6.11",
+    "@types/bun": "^1.4.5",
     "typescript": "~6.0.3"
-  },
-  "packageManager": "bun@1.4.5"
+  }
 }
