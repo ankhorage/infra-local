@@ -3,3 +3,5 @@ dist/
 *.tsbuildinfo
 coverage/
 .DS_Store
+.eslintcache
+node_modules/.cache/prettier/.prettier-cache
